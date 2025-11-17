@@ -1,38 +1,151 @@
-.App {
-  text-align: center;
-}
-
-.App-logo {
-  height: 40vmin;
-  pointer-events: none;
-}
-
-@media (prefers-reduced-motion: no-preference) {
-  .App-logo {
-    animation: App-logo-spin infinite 20s linear;
-  }
-}
-
-.App-header {
-  background-color: #282c34;
+/* -----------------------------
+ GLOBAL PAGE DESIGN
+------------------------------ */
+body {
+  background: linear-gradient(135deg, #4b88ff, #6fd6ff);
   min-height: 100vh;
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  justify-content: center;
-  font-size: calc(10px + 2vmin);
-  color: white;
+  margin: 0;
+  padding: 20px;
+  font-family: 'Poppins', sans-serif;
 }
 
-.App-link {
-  color: #61dafb;
+/* -----------------------------
+ MAIN CONTAINER
+------------------------------ */
+.container-box {
+  max-width: 900px;
+  margin: auto;
+  padding: 30px;
+  background: #ffffff;
+  border-radius: 16px;
+  box-shadow: 0px 8px 24px rgba(0, 0, 0, 0.15);
+  animation: fadeSlide 0.6s ease-out;
 }
 
-@keyframes App-logo-spin {
+/* Animation */
+@keyframes fadeSlide {
   from {
-    transform: rotate(0deg);
+    opacity: 0;
+    transform: translateY(25px);
   }
   to {
-    transform: rotate(360deg);
+    opacity: 1;
+    transform: translateY(0);
   }
+}
+
+/* -----------------------------
+ HEADER
+------------------------------ */
+.container-box h2 {
+  font-weight: bold;
+  letter-spacing: 1px;
+  color: #333;
+}
+
+/* -----------------------------
+ FORM INPUTS
+------------------------------ */
+.form-control {
+  border-radius: 10px !important;
+  border: 1.5px solid #cfcfcf;
+  padding: 10px 12px;
+  transition: 0.25s;
+}
+
+.form-control:focus {
+  border-color: #4b88ff;
+  box-shadow: 0px 0px 8px rgba(75, 136, 255, 0.5);
+}
+
+/* -----------------------------
+ BUTTONS
+------------------------------ */
+.btn {
+  border-radius: 8px !important;
+  font-weight: 500;
+  padding: 8px 14px;
+}
+
+.btn-primary {
+  background: #4b88ff;
+  border: none;
+}
+
+.btn-primary:hover {
+  background: #356ee6;
+}
+
+.btn-warning {
+  color: white;
+  background: #ffb020;
+  border: none;
+}
+
+.btn-warning:hover {
+  background: #e59a15;
+}
+
+.btn-danger {
+  background: #ff4747;
+  border: none;
+}
+
+.btn-danger:hover {
+  background: #e63b3b;
+}
+
+.btn-success {
+  background: #24c26b;
+  border: none;
+}
+
+.btn-success:hover {
+  background: #1faa5c;
+}
+
+/* -----------------------------
+ SEARCH BOX
+------------------------------ */
+.search-input {
+  background: #f5f7fa;
+  border-radius: 10px;
+  padding: 12px;
+  border: 1px solid #d0d0d0;
+}
+
+/* -----------------------------
+ TABLE
+------------------------------ */
+.table {
+  border-radius: 12px !important;
+  overflow: hidden;
+}
+
+.table thead {
+  background: #4b88ff !important;
+  color: white;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.table tbody tr:hover {
+  background: rgba(75, 136, 255, 0.08);
+  transition: 0.2s;
+}
+
+.table td {
+  vertical-align: middle;
+  font-size: 15px;
+}
+
+/* -----------------------------
+ EMPTY MESSAGE
+------------------------------ */
+.no-data {
+  text-align: center;
+  font-size: 18px;
+  color: #666;
+  font-weight: 500;
+  margin-top: 20px;
 }
